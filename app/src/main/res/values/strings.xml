@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">화면 필기</string>
+    <string name="intro">S Pen으로 어떤 앱 화면 위에든 바로 글씨를 쓸 수 있습니다.\n\n• 펜 모드: S Pen·손가락·마우스로 쓰기 (아래 앱은 조작되지 않음).\n• 통과 모드: 쓴 글씨는 그대로 보이고, 손가락·펜 조작이 모두 아래 앱으로 갑니다 (확대/스크롤 가능).\n\n주의: 아래 앱을 확대하거나 스크롤해도 필기는 따라 움직이지 않습니다.</string>
+    <string name="step1_title">1단계: 다른 앱 위에 표시 권한</string>
+    <string name="perm_granted">✅ 허용됨</string>
+    <string name="perm_needed">❌ 아직 허용되지 않음</string>
+    <string name="btn_grant">권한 설정 화면 열기</string>
+    <string name="step2_title">2단계: 필기 시작</string>
+    <string name="btn_start">필기 도구 띄우기</string>
+    <string name="btn_stop">필기 도구 닫기</string>
+    <string name="toast_need_perm">먼저 1단계 권한을 허용해 주세요.</string>
+    <string name="channel_name">필기 레이어</string>
+    <string name="notif_title">화면 필기 실행 중</string>
+    <string name="notif_text">탭하면 설정 화면이 열립니다.</string>
+    <string name="notif_stop">종료</string>
+    <string name="tb_pen">✏️ 펜</string>
+    <string name="tb_pass">👆 통과</string>
+    <string name="tb_eraser">지우개</string>
+    <string name="tb_clear">전체\n삭제</string>
+    <string name="tb_color">색</string>
+    <string name="tb_close">✕</string>
+    <string name="tb_move">⠿</string>
+</resources>
